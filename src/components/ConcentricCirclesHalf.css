@@ -1,0 +1,74 @@
+.container-half {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    pointer-events: none;
+    top: -50%;
+    /* Position so top half is hidden */
+}
+
+.container-half .circle {
+    position: absolute;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Smallest circle - Orange and filled */
+.container-half .circle1 {
+    width: 20vmin;
+    height: 20vmin;
+    background: orange;
+    border: none;
+    box-shadow: 0 0 30px rgba(255, 165, 0, 0.6);
+    z-index: 5;
+}
+
+/* Rings - Increased spacing between arcs */
+.container-half .circle2 {
+    width: 40vmin;
+    height: 40vmin;
+    border: 60px solid rgba(0, 180, 255, 0.5);
+    z-index: 4;
+}
+
+.container-half .circle3 {
+    width: 60vmin;
+    height: 60vmin;
+    border: 60px solid rgba(50, 200, 255, 0.4);
+    z-index: 3;
+}
+
+.container-half .circle4 {
+    width: 80vmin;
+    height: 80vmin;
+    border: 60px solid rgba(100, 220, 255, 0.3);
+    z-index: 2;
+}
+
+.container-half .circle5 {
+    width: 100vmin;
+    height: 100vmin;
+    border: 60px solid rgba(180, 230, 255, 0.2);
+    z-index: 1;
+}
+
+.container-half .centerLine {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1px;
+    height: 50vh;
+    background: rgba(0, 150, 255, 0.5);
+    border-left: 1px dashed rgba(0, 150, 255, 0.8);
+    transform: translate(-50%, 0);
+    transform-origin: top;
+    z-index: 10;
+}

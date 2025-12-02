@@ -1,0 +1,95 @@
+.risk-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 4rem;
+    gap: 4rem;
+    background: white;
+}
+
+.risk-image-container {
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+
+.risk-main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card {
+    position: absolute;
+    background: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    right: -30px;
+}
+
+.stat-cyclone {
+    top: 40px;
+}
+
+.stat-seisme {
+    top: 130px;
+}
+
+.stat-flood {
+    top: 220px;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #f26522;
+    line-height: 1;
+}
+
+.stat-text {
+    font-size: 0.8rem;
+    color: #555;
+    line-height: 1.2;
+}
+
+.risk-content {
+    max-width: 600px;
+}
+
+.risk-content h2 {
+    font-size: 2.5rem;
+    color: #1a1a2e;
+    margin-bottom: 2rem;
+    line-height: 1.2;
+}
+
+.risk-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.tag-item {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    font-size: 0.9rem;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #fff;
+}
+
+.risk-description {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1rem;
+}

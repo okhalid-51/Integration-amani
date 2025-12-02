@@ -1,0 +1,11 @@
+.landing-page {
+    width: 100%;
+    min-height: 100vh;
+    /* Move background here to cover the cards area */
+    background: url('/backgouond.png') no-repeat top center;
+    background-size: 100% auto;
+    /* Or cover, depending on image aspect ratio */
+    position: relative;
+    padding-bottom: 50px;
+    /* Space for ticker */
+}
